@@ -1,0 +1,14 @@
+.venv/
+.env
+data/
+cache/
+outbox/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env.*
+!.env.example
+.DS_Store
+demo/voice_samples/
+*.db
+*.db-*

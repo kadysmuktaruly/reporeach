@@ -1,0 +1,1 @@
+{"url": "https://api.github.com/users/octo-patch", "status": 200, "body": {"name": "Octopus", "type": "User", "twitter_username": null, "email": null, "location": "San Francisco", "bio": "AI developer focused on LLM agents & automation\r\nOpen source contributor \r\nHe/his/him", "login": "octo-patch", "blog": "", "company": "Independent Developer"}}

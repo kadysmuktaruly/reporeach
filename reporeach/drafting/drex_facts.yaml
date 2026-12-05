@@ -1,0 +1,40 @@
+# The ONLY Drex claims that drafts may use. Maintained by the team; every fact has a source.
+# Verified against the public pages on 2026-12-04. Re-check before real outreach.
+#
+# NOT included on purpose (could not confirm from a primary source):
+#   - "~0.2 s median latency" (the HF card reports 0.65 s median for 8k-32k token contexts)
+#   - a product called "Drex Router" (the closest documented thing is the /v1/route endpoint below)
+
+facts:
+  decision_model:
+    text: "Drex is a decision model: you send a state plus typed questions (yes/no, choice, score) and get a probability for every option back, with no generated text."
+    source: https://console.nace.ai/docs
+  hosted_price:
+    text: "Hosted Drex costs $0.03 per 1M input tokens, and output tokens are not billed."
+    source: https://console.nace.ai/docs/drex/reference/pricing
+  deepinfra_price:
+    text: "Drex v1.5 is also on DeepInfra and OpenRouter at $0.04 per 1M input tokens."
+    source: https://deepinfra.com/nace-ai/drex-v1.5
+  open_weights:
+    text: "Drex v1.5 has open weights on Hugging Face (nace-ai/drex-v1.5, about 9B parameters), so it can be self-hosted."
+    source: https://huggingface.co/nace-ai/drex-v1.5
+  many_questions:
+    text: "One Drex call can answer many questions about the same input at once, each with its own probabilities."
+    source: https://console.nace.ai/docs/drex/api-reference/systemone
+  routing_endpoint:
+    text: "Nace also offers a model-routing endpoint that selects a candidate model without executing it, at $0.02 per 1M input tokens."
+    source: https://console.nace.ai/docs/drex/reference/pricing
+
+# Which proof point to use per use case (keys above). One proof point per message, max.
+proof_by_use_case:
+  llm_routing: routing_endpoint
+  tool_selection: hosted_price
+  reranking: many_questions
+  classification_triage: hosted_price
+  guardrails_policy: open_weights
+  agent_next_action: hosted_price
+  default: hosted_price
+
+links:
+  docs: https://console.nace.ai/docs
+  weights: https://huggingface.co/nace-ai/drex-v1.5
