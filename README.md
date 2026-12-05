@@ -12,7 +12,7 @@ LLM is used only to write the drafts. The Drex usage page shows calls, tokens, c
 
 [**Watch the 1:42 demo with voiceover**](demo/reporeach_demo.mp4): a live run on `BerriAI/litellm` (40 PRs
 checked, 2 relevant, 1 person, 41 Drex decisions for $0.0024), then review, approve and the usage page.
-The script is in [`demo/voiceover_script.md`](demo/voiceover_script.md); the lead's email is masked.
+The script is in [`demo/voiceover_script.md`](demo/voiceover_script.md); the lead's name, GitHub handle and email are blurred.
 
 ## Setup (5 commands)
 
